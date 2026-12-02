@@ -1,16 +1,19 @@
-## Hi there 👋
+## Merhaba, ben Ahmet 👋
 
-<!--
-**thesincar/thesincar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Yazılım Geliştirici** | Mobil, Web ve Oyun Geliştirme
 
-Here are some ideas to get you started:
+Bilgisayar Programcılığı mezunuyum. Modern web uygulamaları, RESTful API servisleri, çapraz platform mobil uygulamalar ve Unity tabanlı oyun projeleri geliştiriyorum.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🚀 Odak Alanlarım
+
+- **Web & Backend:** ASP.NET Core MVC, Web API, Node.js ve SQL Server tabanlı yönetim sistemleri
+- **Mobil Geliştirme:** React Native ve Firebase ile gerçek zamanlı mobil uygulamalar
+- **Oyun Geliştirme:** C# ve Unity ile 3D oyun mekanikleri ve arayüz sistemleri
+
+---
+
+### 🛠️ Kullandığım Teknolojiler
+
+<img src="https://skillicons.dev/icons?i=cs,dotnet,js,react,nodejs,python,html,css,bootstrap,unity,firebase,git,github&perline=7" alt="Kullandığım Teknolojiler" />
